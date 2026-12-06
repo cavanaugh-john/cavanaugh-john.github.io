@@ -10,4 +10,4 @@ title: "Teaching"
 
 ### Fall 2026
 
-- [Math 110E: Finite Math for Business (with support)](/csueb110efs2026.qmd)
+- [Math 110E: Finite Math for Business (with support)](/teaching/csueb110efs2026.qmd)

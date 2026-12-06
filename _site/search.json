@@ -7,25 +7,53 @@
     "text": "About this site"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+  },
+  {
+    "objectID": "teaching/index.html#csu-east-bay",
+    "href": "teaching/index.html#csu-east-bay",
+    "title": "Teaching",
+    "section": "",
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+  },
+  {
+    "objectID": "notes/papers/hamilton1982.html",
+    "href": "notes/papers/hamilton1982.html",
+    "title": "Three-Manifolds with Positive Ricci Curvature",
+    "section": "",
+    "text": "The Big Picture"
+  },
+  {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
     "title": "Notes",
     "section": "",
-    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework.\n## Class Notes\n## Paper Expositions - Three-Manifolds with Positive Ricci Curvature\n## Exercise Solutions"
+    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework."
   },
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+    "objectID": "notes/index.html#class-notes",
+    "href": "notes/index.html#class-notes",
+    "title": "Notes",
+    "section": "Class Notes",
+    "text": "Class Notes\n\nUC Berkeley\n\nSpring 2023: Math H185 “Honors Complex Analysis”"
   },
   {
-    "objectID": "teaching.html#csu-east-bay",
-    "href": "teaching.html#csu-east-bay",
-    "title": "Teaching",
-    "section": "",
-    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+    "objectID": "notes/index.html#paper-expositions",
+    "href": "notes/index.html#paper-expositions",
+    "title": "Notes",
+    "section": "Paper Expositions",
+    "text": "Paper Expositions\n\nThree-Manifolds with Positive Ricci Curvature"
+  },
+  {
+    "objectID": "notes/index.html#exercise-solutions",
+    "href": "notes/index.html#exercise-solutions",
+    "title": "Notes",
+    "section": "Exercise Solutions",
+    "text": "Exercise Solutions\n\nDummit and Foote"
   },
   {
     "objectID": "index.html",
@@ -47,33 +75,5 @@
     "title": "John Cavanaugh",
     "section": "Current Projects",
     "text": "Current Projects\nI am currently tackling two papers by Richard Hamilton, Three-manifolds with positive ricci curvature and Four-manifolds with positive curvature operator."
-  },
-  {
-    "objectID": "teaching/index.html",
-    "href": "teaching/index.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
-  },
-  {
-    "objectID": "teaching/index.html#csu-east-bay",
-    "href": "teaching/index.html#csu-east-bay",
-    "title": "Teaching",
-    "section": "",
-    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
-  },
-  {
-    "objectID": "notes/index.html",
-    "href": "notes/index.html",
-    "title": "Notes",
-    "section": "",
-    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework.\n## Class Notes\n### UC Berkeley\n\nSpring 2023: Math H185 “Honors Complex Analysis”\n\n## Paper Expositions\n\nThree-Manifolds with Positive Ricci Curvature\n\n## Exercise Solutions\n\nDummit and Foote"
-  },
-  {
-    "objectID": "notes/papers/hamilton1982.html",
-    "href": "notes/papers/hamilton1982.html",
-    "title": "Three-Manifolds with Positive Ricci Curvature",
-    "section": "",
-    "text": "The Big Picture"
   }
 ]
