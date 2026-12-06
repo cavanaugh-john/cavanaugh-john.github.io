@@ -8,5 +8,6 @@ coursework.
  ## Class Notes
 
  ## Paper Expositions
+ - [Three-Manifolds with Positive Ricci Curvature](/papers/hamilton1982.qmd)
 
  ## Exercise Solutions

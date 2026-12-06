@@ -13,5 +13,14 @@
   },
   "notes.qmd": {
     "notes.html": "353c0ce9"
+  },
+  "notes/index.qmd": {
+    "index.html": "bf129049"
+  },
+  "teaching/csueb110efs2026.qmd": {
+    "csueb110efs2026.html": "4ee0e86b"
+  },
+  "teaching/index.qmd": {
+    "index.html": "0ee790bd"
   }
 }

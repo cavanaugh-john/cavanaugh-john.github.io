@@ -11,7 +11,7 @@
     "href": "notes.html",
     "title": "Notes",
     "section": "",
-    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework."
+    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework.\n## Class Notes\n## Paper Expositions - Three-Manifolds with Positive Ricci Curvature\n## Exercise Solutions"
   },
   {
     "objectID": "teaching.html",
@@ -47,5 +47,26 @@
     "title": "John Cavanaugh",
     "section": "Current Projects",
     "text": "Current Projects\nI am currently tackling two papers by Richard Hamilton, Three-manifolds with positive ricci curvature and Four-manifolds with positive curvature operator."
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+  },
+  {
+    "objectID": "teaching/index.html#csu-east-bay",
+    "href": "teaching/index.html#csu-east-bay",
+    "title": "Teaching",
+    "section": "",
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
+  },
+  {
+    "objectID": "notes/index.html",
+    "href": "notes/index.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework.\n## Class Notes\n## Paper Expositions\n## Exercise Solutions"
   }
 ]
