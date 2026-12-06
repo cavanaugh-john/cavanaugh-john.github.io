@@ -39,7 +39,7 @@
     "href": "notes/index.html#class-notes",
     "title": "Notes",
     "section": "Class Notes",
-    "text": "Class Notes\n\nUC Berkeley\n\nSpring 2023: Math H185 “Honors Complex Analysis”"
+    "text": "Class Notes\nWork in progress."
   },
   {
     "objectID": "notes/index.html#paper-expositions",
@@ -53,7 +53,7 @@
     "href": "notes/index.html#exercise-solutions",
     "title": "Notes",
     "section": "Exercise Solutions",
-    "text": "Exercise Solutions\n\nDummit and Foote"
+    "text": "Exercise Solutions\nWork in progress."
   },
   {
     "objectID": "index.html",
@@ -75,5 +75,19 @@
     "title": "John Cavanaugh",
     "section": "Current Projects",
     "text": "Current Projects\nI am currently tackling two papers by Richard Hamilton, Three-manifolds with positive ricci curvature and Four-manifolds with positive curvature operator."
+  },
+  {
+    "objectID": "notes/index.html#expositions",
+    "href": "notes/index.html#expositions",
+    "title": "Notes",
+    "section": "Expositions",
+    "text": "Expositions\n\nThree-Manifolds with Positive Ricci Curvature\nUniformization Theorem for Riemann Surfaces: The Classical Theory\nUniformization Theorem for Riemann Surfaces: By Ricci Flow"
+  },
+  {
+    "objectID": "notes/exposition/hamilton1982.html",
+    "href": "notes/exposition/hamilton1982.html",
+    "title": "Three-Manifolds with Positive Ricci Curvature",
+    "section": "",
+    "text": "The Big Picture\nThis paper is foundational to the study of Ricci flow. In this paper, Hamilton first considers the equation \\[\n\\frac{\\partial}{\\partial t} g_{ij} = - 2 R_{ij}\n\\] as an object of study in geometric analysis."
   }
 ]
