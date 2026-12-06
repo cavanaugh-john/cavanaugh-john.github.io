@@ -7,45 +7,45 @@
     "text": "About this site"
   },
   {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Here you will find notes I have written in mathematics courses, or produced outside of standard coursework."
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
     "section": "",
-    "text": "Math 110E: Finite Math for Business (with support) ### Fall 2026\nMath 110E: Finite Math for Business (with support)"
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
   },
   {
     "objectID": "teaching.html#csu-east-bay",
     "href": "teaching.html#csu-east-bay",
     "title": "Teaching",
     "section": "",
-    "text": "Math 110E: Finite Math for Business (with support) ### Fall 2026\nMath 110E: Finite Math for Business (with support)"
+    "text": "Math 110E: Finite Math for Business (with support)\n\n\n\n\n\nMath 110E: Finite Math for Business (with support)"
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "John Cavanaugh",
     "section": "",
-    "text": "I am a master’s student in mathematics."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "John Cavanaugh",
-    "section": "Research Interests",
-    "text": "Research Interests\n\nNonlinear Wave equations\nGeometric flows, specifically the Ricci flow and wave maps"
+    "text": "I am a master’s student studying mathematics at CSU East Bay. My current research interests are nonlinear wave equations, specifically questions of global existence. I am also interested in geometric evolution equations, such as the Ricci flow and wave maps."
   },
   {
     "objectID": "index.html#conferences",
     "href": "index.html#conferences",
     "title": "John Cavanaugh",
     "section": "Conferences",
-    "text": "Conferences\n\nSIAM NCC 26 special session talk\nAnalysis of PDEs SLMath Graduate Summer School 2026 attendee"
+    "text": "Conferences\n\nSIAM NCC26 special session talk\nAnalysis of PDEs SLMath Graduate Summer School 2026 attendee"
   },
   {
     "objectID": "index.html#current-projects",
     "href": "index.html#current-projects",
     "title": "John Cavanaugh",
     "section": "Current Projects",
-    "text": "Current Projects\n\nCurrently studying the Poincare conjecture"
+    "text": "Current Projects\nI am currently tackling two papers by Richard Hamilton, Three-manifolds with positive ricci curvature and Four-manifolds with positive curvature operator."
   }
 ]

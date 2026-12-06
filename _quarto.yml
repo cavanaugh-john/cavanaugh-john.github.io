@@ -8,9 +8,10 @@ website:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
-      - href: teaching.qmd
+      - href: teaching/index.qmd
         text: Teaching
+      - href: notes/index.qmd
+        text: Notes
 
 format:
   html:

@@ -1,0 +1,13 @@
+---
+title: "Notes"
+---
+
+Here you will find notes I have written in mathematics courses, or produced outside of standard
+coursework.
+
+ ## Class Notes
+
+ ## Paper Expositions
+ - [Three-Manifolds with Positive Ricci Curvature](/papers/hamilton1982.qmd)
+
+ ## Exercise Solutions
