@@ -5,16 +5,16 @@ title: "Notes"
 Here you will find notes I have written in mathematics courses, or produced outside of standard
 coursework.
 
- ## Class Notes
+## Class Notes
 
- ### UC Berkeley
+### UC Berkeley
 
- - Spring 2023: Math H185 "Honors Complex Analysis"
+- Spring 2023: Math H185 "Honors Complex Analysis"
 
- ## Paper Expositions
+## Paper Expositions
 
- - [Three-Manifolds with Positive Ricci Curvature](/papers/hamilton1982.qmd)
+- [Three-Manifolds with Positive Ricci Curvature](./papers/hamilton1982.qmd)
 
- ## Exercise Solutions
+## Exercise Solutions
 
- - Dummit and Foote
+- Dummit and Foote

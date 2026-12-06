@@ -22,5 +22,8 @@
   },
   "teaching/index.qmd": {
     "index.html": "0ee790bd"
+  },
+  "notes/papers/hamilton1982.qmd": {
+    "hamilton1982.html": "bcc76856"
   }
 }
