@@ -1,0 +1,12 @@
+---
+title: "Three-Manifolds with Positive Ricci Curvature"
+---
+
+# The Big Picture
+
+This paper is foundational to the study of Ricci flow. In this paper, Hamilton first considers
+the equation
+$$
+\frac{\partial}{\partial t} g_{ij} = - 2 R_{ij}
+$$
+as an object of study in geometric analysis.

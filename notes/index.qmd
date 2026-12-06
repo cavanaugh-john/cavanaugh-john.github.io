@@ -7,14 +7,14 @@ coursework.
 
 ## Class Notes
 
-### UC Berkeley
+Work in progress.
 
-- Spring 2023: Math H185 "Honors Complex Analysis"
+## Expositions
 
-## Paper Expositions
-
-- [Three-Manifolds with Positive Ricci Curvature](/notes/papers/hamilton1982.qmd)
+- [Three-Manifolds with Positive Ricci Curvature](/notes/exposition/hamilton1982.qmd)
+- [Uniformization Theorem for Riemann Surfaces: The Classical Theory](/notes/exposition/uniformization-i.qmd)
+- [Uniformization Theorem for Riemann Surfaces: By Ricci Flow](/notes/exposition/uniformization-ii.qmd)
 
 ## Exercise Solutions
 
-- Dummit and Foote
+Work in progress.

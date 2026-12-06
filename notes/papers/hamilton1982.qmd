@@ -1,7 +1,0 @@
----
-title: "Three-Manifolds with Positive Ricci Curvature"
----
-
-# The Big Picture
-
-
