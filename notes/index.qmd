@@ -7,7 +7,14 @@ coursework.
 
  ## Class Notes
 
+ ### UC Berkeley
+
+ - Spring 2023: Math H185 "Honors Complex Analysis"
+
  ## Paper Expositions
+
  - [Three-Manifolds with Positive Ricci Curvature](/papers/hamilton1982.qmd)
 
  ## Exercise Solutions
+
+ - Dummit and Foote
