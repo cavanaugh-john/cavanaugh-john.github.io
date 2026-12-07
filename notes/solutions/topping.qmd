@@ -1,0 +1,25 @@
+---
+title: "Topping's Lectures on Ricci Flow"
+---
+
+While Topping's notes do not have any numbered exercises, I have found it useful to carry out the following
+verifications as I've read along.
+
+# Chapter 1
+
+::: {#exr-ricci-scaling}
+## Scaling the Ricci tensor
+
+Show that $\operatorname{Ric}(cg)=\operatorname{Ric}(g)$ for every
+spatially constant $c>0$.
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+## Solution
+
+The factors of $c$ and $c^{-1}$ cancel in the Christoffel formula,
+so the connection and its Ricci tensor are unchanged.
+:::
+
+
+

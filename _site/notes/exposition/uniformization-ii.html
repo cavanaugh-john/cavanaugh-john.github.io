@@ -69,6 +69,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../styles.css">
 </head>
@@ -113,8 +142,16 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#introduction" id="toc-introduction" class="nav-link active" data-scroll-target="#introduction">Introduction</a></li>
+  <li><a href="#rotational-symmetry" id="toc-rotational-symmetry" class="nav-link" data-scroll-target="#rotational-symmetry">Rotational Symmetry</a></li>
+  <li><a href="#gradient-shrinking-soliton-has-positive-constant-curvature" id="toc-gradient-shrinking-soliton-has-positive-constant-curvature" class="nav-link" data-scroll-target="#gradient-shrinking-soliton-has-positive-constant-curvature">Gradient Shrinking Soliton Has Positive Constant Curvature</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -138,8 +175,58 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<section id="introduction" class="level1">
+<h1>Introduction</h1>
+<p>In what follows, take care that one does not confuse the notion of a <em>Riemann surface</em> with a <em>Riemannian surface</em>. These are distinct concepts.</p>
+</section>
+<section id="rotational-symmetry" class="level1">
+<h1>Rotational Symmetry</h1>
+<p>Let us first introduce some basic definitions, starting with the definition of a group.</p>
+<div id="def-group" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 1 (Group)</strong></span> A group <span class="math inline">\((G, \circ)\)</span> is a set <span class="math inline">\(G\)</span> equipped with a binary operation <span class="math inline">\(\circ\)</span> such that</p>
+<ol type="1">
+<li><p>There exists an element <span class="math inline">\(\operatorname{id} \in G\)</span> such that <span class="math inline">\(f \circ \operatorname{id} = f = \operatorname{id} \circ f\)</span> for all <span class="math inline">\(f \in G\)</span>.</p></li>
+<li><p>For each <span class="math inline">\(f \in G\)</span>, there exists an element <span class="math inline">\(f^{-1}\)</span> such that <span class="math inline">\(f \circ f^{-1} = \operatorname{id} = f^{-1} \circ f\)</span>.</p></li>
+<li><p>The binary operation is associative, in that for all <span class="math inline">\(f_1, f_2 , f_3 \in G\)</span> we have <span class="math inline">\(f_1 \circ (f_2 \circ f_3) = (f_1 \circ f_2) \circ f_3\)</span>.</p></li>
+</ol>
+</div>
+<p>For all the various intricacies of group theory, take a look at your favorite abstract algebra textbook. One has probably seen the elementary definition of an isometry below in their study of metric spaces.</p>
+<div id="def-isometry" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 2 (Isometry for metric spaces)</strong></span> Let <span class="math inline">\((X_1, d_1)\)</span> and <span class="math inline">\((X_2, d_2)\)</span> be a metric spaces, and suppose <span class="math inline">\(f : X_1 \to X_2\)</span> is a bijection satisfying <span class="math inline">\(d_1 (p, q) = d_2 (f(p), f(q))\)</span> for all <span class="math inline">\(p, q \in M\)</span>. Then <span class="math inline">\(f\)</span> is said to be an isometry.</p>
+</div>
+<p>For Riemannian manifolds, we can express the isometry condition using the metric tensor.</p>
+<div id="def-isometry-rm-mfds" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 3 (Isometry for Riemannian manifolds)</strong></span> Suppose <span class="math inline">\((M, g)\)</span> and <span class="math inline">\((\widetilde{M}, \widetilde{g})\)</span> are Riemannian manifolds. An isometry from <span class="math inline">\((M, g)\)</span> to <span class="math inline">\((\widetilde{M}, \widetilde{g})\)</span> is a diffeomorphism <span class="math inline">\(f : M \to \widetilde{M}\)</span> such that <span class="math inline">\(f^\ast \widetilde{g} = g\)</span>.</p>
+</div>
+<div id="def-one-parameter-isometry-group" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 4</strong></span> Let <span class="math inline">\((M, g)\)</span> be a Riemannian manifold, and let <span class="math inline">\(G = \{f^t\}\)</span> be a family of isometries <span class="math inline">\(f^t : M \to M\)</span> indexed by <span class="math inline">\(t \in \mathbb{R}\)</span>. We say <span class="math inline">\(G\)</span> is a one-parameter isometry group if for each <span class="math inline">\(s,t \in \mathbb{R}\)</span> we have</p>
+<ol type="1">
+<li><p><span class="math inline">\(f^{s + t} = f^s f^t\)</span>.</p></li>
+<li><p><span class="math inline">\(f^{-t} = (f^t)^{-1}\)</span>.</p></li>
+<li><p>For each <span class="math inline">\((t, p) \in \mathbb{R} \times M\)</span>, <span class="math inline">\((t,p) \mapsto f^t p\)</span> is smooth.</p></li>
+</ol>
+</div>
+<p>Observe that every Riemannian manifold has at least one one-parameter isometry group defined on it: <span class="math inline">\(\{f^t\}\)</span> for which <span class="math inline">\(f^t = \operatorname{id}\)</span> for all <span class="math inline">\(t\in \mathbb{R}\)</span>. We say that a one-parameter isometry group is nontrivial if it has <em>at least</em> one <span class="math inline">\(f^t \neq \operatorname{id}\)</span>.</p>
+<div id="def-rotational-symmetry" class="theorem definition">
+<p><span class="theorem-title"><strong>Definition 5 (Rotational symmetry)</strong></span> Let <span class="math inline">\((M^2 , g)\)</span> be a Riemannian surface. We say that <span class="math inline">\(M\)</span> is rotationally symmetric if there exists a nontrivial one-parameter isometry group <span class="math inline">\(\{f^t\}\)</span> such that:</p>
+<ol type="1">
+<li><p>there exists some <span class="math inline">\(p \in M\)</span> such that <span class="math inline">\(f^t (p) = p\)</span> for all <span class="math inline">\(t \in \mathbb{R}\)</span>;</p></li>
+<li><p>there exists some positive <span class="math inline">\(T\)</span> satisfying <span class="math inline">\(f^{t+T} = f^t\)</span> for all <span class="math inline">\(t \in \mathbb{R}\)</span>.</p></li>
+</ol>
+</div>
+<p>We now present crucial ingredients toward the proof of the uniformization theorem, as proved in</p>
+<div id="thm-rotationally-symmetric" class="theorem">
+<p><span class="theorem-title"><strong>Theorem 1</strong></span> Let <span class="math inline">\((M^2 , g)\)</span> be a two-dimensional, complete Riemannian manifold with a nontrivial Killing vector field <span class="math inline">\(X\)</span>. If <span class="math inline">\(X\)</span> vanishes at <span class="math inline">\(p \in M\)</span>, then <span class="math inline">\((M^2, g)\)</span> is rotationally symmetric.</p>
+</div>
+<div class="proof">
+<p><span class="proof-title"><em>Proof</em>. </span>Insert proof here.</p>
+</div>
+</section>
+<section id="gradient-shrinking-soliton-has-positive-constant-curvature" class="level1">
+<h1>Gradient Shrinking Soliton Has Positive Constant Curvature</h1>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

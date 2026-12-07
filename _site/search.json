@@ -53,7 +53,7 @@
     "href": "notes/index.html#exercise-solutions",
     "title": "Notes",
     "section": "Exercise Solutions",
-    "text": "Exercise Solutions\nWork in progress."
+    "text": "Exercise Solutions\n\nTopping’s Lectures on the Ricci Flow\n\nWork in progress."
   },
   {
     "objectID": "index.html",
@@ -89,5 +89,19 @@
     "title": "Three-Manifolds with Positive Ricci Curvature",
     "section": "",
     "text": "The Big Picture\nThis paper is foundational to the study of Ricci flow. In this paper, Hamilton first considers the equation \\[\n\\frac{\\partial}{\\partial t} g_{ij} = - 2 R_{ij}\n\\] as an object of study in geometric analysis."
+  },
+  {
+    "objectID": "notes/exposition/uniformization-ii.html",
+    "href": "notes/exposition/uniformization-ii.html",
+    "title": "Uniformization by Ricci Flow",
+    "section": "",
+    "text": "Introduction\nIn what follows, take care that one does not confuse the notion of a Riemann surface with a Riemannian surface. These are distinct concepts.\n\n\nRotational Symmetry\nLet us first introduce some basic definitions, starting with the definition of a group.\n\nDefinition 1 (Group) A group \\((G, \\circ)\\) is a set \\(G\\) equipped with a binary operation \\(\\circ\\) such that\n\nThere exists an element \\(\\operatorname{id} \\in G\\) such that \\(f \\circ \\operatorname{id} = f = \\operatorname{id} \\circ f\\) for all \\(f \\in G\\).\nFor each \\(f \\in G\\), there exists an element \\(f^{-1}\\) such that \\(f \\circ f^{-1} = \\operatorname{id} = f^{-1} \\circ f\\).\nThe binary operation is associative, in that for all \\(f_1, f_2 , f_3 \\in G\\) we have \\(f_1 \\circ (f_2 \\circ f_3) = (f_1 \\circ f_2) \\circ f_3\\).\n\n\nFor all the various intricacies of group theory, take a look at your favorite abstract algebra textbook. One has probably seen the elementary definition of an isometry below in their study of metric spaces.\n\nDefinition 2 (Isometry for metric spaces) Let \\((X_1, d_1)\\) and \\((X_2, d_2)\\) be a metric spaces, and suppose \\(f : X_1 \\to X_2\\) is a bijection satisfying \\(d_1 (p, q) = d_2 (f(p), f(q))\\) for all \\(p, q \\in M\\). Then \\(f\\) is said to be an isometry.\n\nFor Riemannian manifolds, we can express the isometry condition using the metric tensor.\n\nDefinition 3 (Isometry for Riemannian manifolds) Suppose \\((M, g)\\) and \\((\\widetilde{M}, \\widetilde{g})\\) are Riemannian manifolds. An isometry from \\((M, g)\\) to \\((\\widetilde{M}, \\widetilde{g})\\) is a diffeomorphism \\(f : M \\to \\widetilde{M}\\) such that \\(f^\\ast \\widetilde{g} = g\\).\n\n\nDefinition 4 Let \\((M, g)\\) be a Riemannian manifold, and let \\(G = \\{f^t\\}\\) be a family of isometries \\(f^t : M \\to M\\) indexed by \\(t \\in \\mathbb{R}\\). We say \\(G\\) is a one-parameter isometry group if for each \\(s,t \\in \\mathbb{R}\\) we have\n\n\\(f^{s + t} = f^s f^t\\).\n\\(f^{-t} = (f^t)^{-1}\\).\nFor each \\((t, p) \\in \\mathbb{R} \\times M\\), \\((t,p) \\mapsto f^t p\\) is smooth.\n\n\nObserve that every Riemannian manifold has at least one one-parameter isometry group defined on it: \\(\\{f^t\\}\\) for which \\(f^t = \\operatorname{id}\\) for all \\(t\\in \\mathbb{R}\\). We say that a one-parameter isometry group is nontrivial if it has at least one \\(f^t \\neq \\operatorname{id}\\).\n\nDefinition 5 (Rotational symmetry) Let \\((M^2 , g)\\) be a Riemannian surface. We say that \\(M\\) is rotationally symmetric if there exists a nontrivial one-parameter isometry group \\(\\{f^t\\}\\) such that:\n\nthere exists some \\(p \\in M\\) such that \\(f^t (p) = p\\) for all \\(t \\in \\mathbb{R}\\);\nthere exists some positive \\(T\\) satisfying \\(f^{t+T} = f^t\\) for all \\(t \\in \\mathbb{R}\\).\n\n\nWe now present crucial ingredients toward the proof of the uniformization theorem, as proved in\n\nTheorem 1 Let \\((M^2 , g)\\) be a two-dimensional, complete Riemannian manifold with a nontrivial Killing vector field \\(X\\). If \\(X\\) vanishes at \\(p \\in M\\), then \\((M^2, g)\\) is rotationally symmetric.\n\n\nProof. Insert proof here.\n\n\n\nGradient Shrinking Soliton Has Positive Constant Curvature"
+  },
+  {
+    "objectID": "notes/exposition/uniformization-ii.html#one-parameter-groups",
+    "href": "notes/exposition/uniformization-ii.html#one-parameter-groups",
+    "title": "Uniformization by Ricci Flow",
+    "section": "One-parameter groups",
+    "text": "One-parameter groups"
   }
 ]

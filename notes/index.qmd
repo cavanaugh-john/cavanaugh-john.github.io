@@ -17,4 +17,6 @@ Work in progress.
 
 ## Exercise Solutions
 
+- [Topping's *Lectures on the Ricci Flow*](/notes/solutions/topping.qmd)
+
 Work in progress.
