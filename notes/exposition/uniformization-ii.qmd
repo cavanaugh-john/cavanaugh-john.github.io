@@ -1,3 +1,19 @@
 ---
 title: "Uniformization by Ricci Flow"
 ---
+
+::: {#thm-rotationally-symmetric}
+
+## Rotationally symmetry
+
+Let $(M^2 , g)$ be a two-dimensional, complete Riemannian manifold with a nontrivial Killing vector field $X$. If $X$
+vanishes at $p \in M$, then $(M^2, g)$ is rotationally symmetric.
+
+:::
+
+::: {.proof}
+
+We will show there exists a nontrivial one-parameter isometry group $\{f^t\}$ and some positive $T$
+satisfying $f^{t+T} = f^t$ for all $t$. 
+
+:::
