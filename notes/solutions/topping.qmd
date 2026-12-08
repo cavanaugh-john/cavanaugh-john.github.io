@@ -22,13 +22,15 @@ constant $c>0$.
 We first give a coordinate proof. Let $\widetilde{g}_{ij} = c g_{ij}$ for $c > 0$. Then $\widetilde{g}^{ij} = c^{-1} g^{ij}$, by inverting the matrix in
 local coordinates. Moreover, $\partial_k \widetilde{g}_{ij} = c \partial_k g_{ij}$. Using the formula for the
 Christoffel symbols in terms of the metric, we have
-\begin{align}
+$$
+\begin{aligned}
 \widetilde{\Gamma}^k_{ij} &= \frac12 \widetilde{g}^{kl} \left( \partial_i \widetilde{g}_{jl} + \partial_j
 \widetilde{g}_{il} - \partial_l \widetilde{g}_{ij} \right)\\
 &= \frac12 c^{-1} g^{kl} \left( c \partial_i g_{jl} + c \partial_j g_{il} - c \partial_l g_{ij} \right)\\
 &= \frac12 g^{kl} \left( \partial_i g_{jl} + \partial_j g_{il} - \partial_l g_{ij} \right)\\
 &= \Gamma^k_{ij}.
-\end{align}
+\end{aligned}
+$$
 In words, the Christoffel symbols are unchanged under a uniform scaling of the metric. Hence,
 $$
 \operatorname{Ric}_{ij} = \partial_k \Gamma_{ij}^k - \partial_j \Gamma^{k}_{ik} + \Gamma^k_{kl} \Gamma^l_{ij}
