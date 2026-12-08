@@ -8,17 +8,41 @@ verifications as I've read along.
 # Chapter 1
 
 ::: {#exr-ricci-scaling}
-## Scaling the Ricci tensor
+
+## Ricci tensor is scaling-invariant
 
 Show that $\operatorname{Ric}(cg)=\operatorname{Ric}(g)$ for every
-spatially constant $c>0$.
+constant $c>0$.
+
 :::
 
 ::: {.callout-note collapse="true" icon="false"}
 ## Solution
 
-The factors of $c$ and $c^{-1}$ cancel in the Christoffel formula,
-so the connection and its Ricci tensor are unchanged.
+We first give a coordinate proof. Let $\widetilde{g}_{ij} = c g_{ij}$ for $c > 0$. Then $\widetilde{g}^{ij} = c^{-1} g^{ij}$, by inverting the matrix in
+local coordinates. Moreover, $\partial_k \widetilde{g}_{ij} = c \partial_k g_{ij}$. Using the formula for the
+Christoffel symbols in terms of the metric, we have
+\begin{align}
+\widetilde{\Gamma}^k_{ij} &= \frac12 \widetilde{g}^{kl} \left( \partial_i \widetilde{g}_{jl} + \partial_j
+\widetilde{g}_{il} - \partial_l \widetilde{g}_{ij} \right)\\
+&= \frac12 c^{-1} g^{kl} \left( c \partial_i g_{jl} + c \partial_j g_{il} - c \partial_l g_{ij} \right)\\
+&= \frac12 g^{kl} \left( \partial_i g_{jl} + \partial_j g_{il} - \partial_l g_{ij} \right)\\
+&= \Gamma^k_{ij}.
+\end{align}
+In words, the Christoffel symbols are unchanged under a uniform scaling of the metric. Hence,
+$$
+\operatorname{Ric}_{ij} = \partial_k \Gamma_{ij}^k - \partial_j \Gamma^{k}_{ik} + \Gamma^k_{kl} \Gamma^l_{ij}
+- \Gamma^k_{jl} \Gamma^l_{ik}.
+$$
+is also unchanged under such a scaling. We conclude that $\operatorname{Ric}(cg)=\operatorname{Ric}(g)$
+
+Now we give a coordinate-independent proof. Letting $\widetilde{g} = cg$ for a constant $c$, note that
+$\nabla \widetilde{g} = \nabla (cg) = c \nabla g = 0$, so $\nabla$ preserves $\widetilde{g}$. Also observe that
+it is still torsion free. Hence, by uniqueness of the Levi-Cevita connection $\nabla$ is the Levi-Cevita connection
+of $\widetilde{g}$. Since the Riemann curvature is determined by $\nabla$, it is the same for both metrics. Since
+the Ricci curvature is given by $\operatorname{tr} \bigl( X \mapsto R_p (X,Y)Z \bigr)$ for each $p$, we conclude
+that the Ricci curvature is also the same.
+
 :::
 
 

@@ -53,7 +53,7 @@
     "href": "notes/index.html#exercise-solutions",
     "title": "Notes",
     "section": "Exercise Solutions",
-    "text": "Exercise Solutions\n\nTopping’s Lectures on the Ricci Flow\n\nWork in progress."
+    "text": "Exercise Solutions\nWork in progress.\n\nTopping’s Lectures on the Ricci Flow"
   },
   {
     "objectID": "index.html",
@@ -103,5 +103,26 @@
     "title": "Uniformization by Ricci Flow",
     "section": "One-parameter groups",
     "text": "One-parameter groups"
+  },
+  {
+    "objectID": "notes/solutions/topping.html",
+    "href": "notes/solutions/topping.html",
+    "title": "Topping’s Lectures on Ricci Flow",
+    "section": "",
+    "text": "While Topping’s notes do not have any numbered exercises, I have found it useful to carry out the following verifications as I’ve read along.\n\nChapter 1\n\nExercise 1 (Ricci tensor is scaling-invariant) Show that \\(\\operatorname{Ric}(cg)=\\operatorname{Ric}(g)\\) for every constant \\(c&gt;0\\).\n\n\n\n\n\n\n\nNoteSolution\n\n\n\n\n\nWe first give a coordinate proof. Let \\(\\widetilde{g}_{ij} = c g_{ij}\\) for \\(c &gt; 0\\). Then \\(\\widetilde{g}^{ij} = c^{-1} g^{ij}\\), by inverting the matrix in local coordinates. Moreover, \\(\\partial_k \\widetilde{g}_{ij} = c \\partial_k g_{ij}\\). Using the formula for the Christoffel symbols in terms of the metric, we have \\[\\begin{align}\n\\widetilde{\\Gamma}^k_{ij} &= \\frac12 \\widetilde{g}^{kl} \\left( \\partial_i \\widetilde{g}_{jl} + \\partial_j\n\\widetilde{g}_{il} - \\partial_l \\widetilde{g}_{ij} \\right)\\\\\n&= \\frac12 c^{-1} g^{kl} \\left( c \\partial_i g_{jl} + c \\partial_j g_{il} - c \\partial_l g_{ij} \\right)\\\\\n&= \\frac12 g^{kl} \\left( \\partial_i g_{jl} + \\partial_j g_{il} - \\partial_l g_{ij} \\right)\\\\\n&= \\Gamma^k_{ij}.\n\\end{align}\\] In words, the Christoffel symbols are unchanged under a uniform scaling of the metric. Hence, \\[\n\\operatorname{Ric}_{ij} = \\partial_k \\Gamma_{ij}^k - \\partial_j \\Gamma^{k}_{ik} + \\Gamma^k_{kl} \\Gamma^l_{ij}\n- \\Gamma^k_{jl} \\Gamma^l_{ik}.\n\\] is also unchanged under such a scaling. We conclude that \\(\\operatorname{Ric}(cg)=\\operatorname{Ric}(g)\\)\nNow we give a coordinate-independent proof. Letting \\(\\widetilde{g} = cg\\) for a constant \\(c\\), note that \\(\\nabla \\widetilde{g} = \\nabla (cg) = c \\nabla g = 0\\), so \\(\\nabla\\) preserves \\(\\widetilde{g}\\). Also observe that it is still torsion free. Hence, by uniqueness of the Levi-Cevita connection \\(\\nabla\\) is the Levi-Cevita connection of \\(\\widetilde{g}\\). Since the Riemann curvature is determined by \\(\\nabla\\), it is the same for both metrics. Since the Ricci curvature is given by \\(\\operatorname{tr} \\bigl( X \\mapsto R_p (X,Y)Z \\bigr)\\) for each \\(p\\), we conclude that the Ricci curvature is also the same."
+  },
+  {
+    "objectID": "notes/index.html#formulas",
+    "href": "notes/index.html#formulas",
+    "title": "Notes",
+    "section": "Formulas",
+    "text": "Formulas"
+  },
+  {
+    "objectID": "notes/index.html#formula-sheets",
+    "href": "notes/index.html#formula-sheets",
+    "title": "Notes",
+    "section": "Formula Sheets",
+    "text": "Formula Sheets"
   }
 ]
