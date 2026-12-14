@@ -191,17 +191,47 @@ window.Quarto = {
 </div>
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>We first give a coordinate proof. Let <span class="math inline">\(\widetilde{g}_{ij} = c g_{ij}\)</span> for <span class="math inline">\(c &gt; 0\)</span>. Then <span class="math inline">\(\widetilde{g}^{ij} = c^{-1} g^{ij}\)</span>, by inverting the matrix in local coordinates. Moreover, <span class="math inline">\(\partial_k \widetilde{g}_{ij} = c \partial_k g_{ij}\)</span>. Using the formula for the Christoffel symbols in terms of the metric, we have <span class="math display">\[\begin{align}
+<p>We first give a coordinate proof. Let <span class="math inline">\(\widetilde{g}_{ij} = c g_{ij}\)</span> for <span class="math inline">\(c &gt; 0\)</span>. Then <span class="math inline">\(\widetilde{g}^{ij} = c^{-1} g^{ij}\)</span>, by inverting the matrix in local coordinates. Moreover, <span class="math inline">\(\partial_k \widetilde{g}_{ij} = c \partial_k g_{ij}\)</span>. Using the formula for the Christoffel symbols in terms of the metric, we have <span class="math display">\[
+\begin{aligned}
 \widetilde{\Gamma}^k_{ij} &amp;= \frac12 \widetilde{g}^{kl} \left( \partial_i \widetilde{g}_{jl} + \partial_j
 \widetilde{g}_{il} - \partial_l \widetilde{g}_{ij} \right)\\
 &amp;= \frac12 c^{-1} g^{kl} \left( c \partial_i g_{jl} + c \partial_j g_{il} - c \partial_l g_{ij} \right)\\
 &amp;= \frac12 g^{kl} \left( \partial_i g_{jl} + \partial_j g_{il} - \partial_l g_{ij} \right)\\
 &amp;= \Gamma^k_{ij}.
-\end{align}\]</span> In words, the Christoffel symbols are unchanged under a uniform scaling of the metric. Hence, <span class="math display">\[
+\end{aligned}
+\]</span> In words, the Christoffel symbols are unchanged under a uniform scaling of the metric. Hence, <span class="math display">\[
 \operatorname{Ric}_{ij} = \partial_k \Gamma_{ij}^k - \partial_j \Gamma^{k}_{ik} + \Gamma^k_{kl} \Gamma^l_{ij}
 - \Gamma^k_{jl} \Gamma^l_{ik}.
 \]</span> is also unchanged under such a scaling. We conclude that <span class="math inline">\(\operatorname{Ric}(cg)=\operatorname{Ric}(g)\)</span></p>
 <p>Now we give a coordinate-independent proof. Letting <span class="math inline">\(\widetilde{g} = cg\)</span> for a constant <span class="math inline">\(c\)</span>, note that <span class="math inline">\(\nabla \widetilde{g} = \nabla (cg) = c \nabla g = 0\)</span>, so <span class="math inline">\(\nabla\)</span> preserves <span class="math inline">\(\widetilde{g}\)</span>. Also observe that it is still torsion free. Hence, by uniqueness of the Levi-Cevita connection <span class="math inline">\(\nabla\)</span> is the Levi-Cevita connection of <span class="math inline">\(\widetilde{g}\)</span>. Since the Riemann curvature is determined by <span class="math inline">\(\nabla\)</span>, it is the same for both metrics. Since the Ricci curvature is given by <span class="math inline">\(\operatorname{tr} \bigl( X \mapsto R_p (X,Y)Z \bigr)\)</span> for each <span class="math inline">\(p\)</span>, we conclude that the Ricci curvature is also the same.</p>
+</div>
+</div>
+</div>
+<div id="exr-einstein-solution" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 2 (Einstein metrics)</strong></span> Suppose <span class="math inline">\(g_0\)</span> is a metric such that <span class="math display">\[
+\operatorname{Ric} (g_0) = \lambda g_0
+\]</span> for some constant <span class="math inline">\(\lambda \in \mathbb{R}\)</span>.</p>
+<ol type="1">
+<li>Show that <span class="math inline">\(g(t) = (1 - 2\lambda t) g_0\)</span> is a solution to <span class="math inline">\(\frac{\partial g}{\partial t} = - 2 \operatorname{Ric} (g)\)</span>.</li>
+<li>Show that the round ‘unit’ sphere <span class="math inline">\((S^n , g_0)\)</span> collapses to a point at time <span class="math inline">\(T = 1/(2n-2)\)</span> for <span class="math inline">\(n \geq 2\)</span>.</li>
+<li>Show that if <span class="math inline">\(g_0\)</span> is a hyperbolic metric, then the manifold expands homothetically for all <span class="math inline">\(t &gt; 0\)</span>.</li>
+</ol>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Start with the ansatz <span class="math inline">\(g(t) = c(t) g_0\)</span> with <span class="math inline">\(c(0) = 1\)</span>. For all <span class="math inline">\(t \in \mathbb{R}\)</span> with <span class="math inline">\(c(t)&gt;0\)</span>, <span class="math inline">\(\operatorname{Ric}(g(t)) = \operatorname{Ric}(g_0)\)</span> by <a href="#exr-ricci-scaling" class="quarto-xref">Exercise&nbsp;1</a>. We have <span class="math inline">\(\partial g / \partial t = c^\prime (t) g_0\)</span>, so that <span class="math display">\[
+c^\prime (t) g_0 = - 2 \operatorname{Ric} (g) = - 2 \lambda g_0.
+\]</span> This gives the ODE <span class="math inline">\(c^\prime (t) = - 2 \lambda\)</span>, implying <span class="math inline">\(c(t) = c(0) - 2 \lambda t\)</span>. Hence, <span class="math inline">\(g(t) = (1 - 2 \lambda t) g_0\)</span>. We see that <span class="math inline">\(g(t) = 0\)</span> at <span class="math inline">\(t = \frac{1}{2\lambda}\)</span>, assuming <span class="math inline">\(\lambda &gt; 0\)</span>. On the contrary, if <span class="math inline">\(\lambda &lt; 0\)</span> then <span class="math inline">\((1 - 2 \lambda t) \to \infty\)</span> for all <span class="math inline">\(t \geq 0\)</span> as <span class="math inline">\(t \to \infty\)</span>. For the unit round sphere, <span class="math inline">\(\lambda = n-1\)</span> and for the hyperbolic metric, <span class="math inline">\(\lambda = 1 - n\)</span>. So for the former, the sphere shrinks to a point at time <span class="math inline">\(t = 1/(2n-2)\)</span> and for the latter the manifold expands for all time.</p>
 </div>
 </div>
 </div>

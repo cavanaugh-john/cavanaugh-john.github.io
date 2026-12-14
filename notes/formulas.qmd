@@ -1,0 +1,15 @@
+---
+title: "Formulas"
+---
+
+$$
+\Gamma^k_{ij} = \frac12 g^{kl} \left( \partial_i g_{jl} + \partial_j g_{il} - \partial_l g_{ij} \right)
+$$
+
+$$
+\frac{\partial}{\partial y^j} = \frac{\partial x^i}{\partial y^j} \frac{\partial}{\partial x^i}
+$$
+
+$$
+dy^j = \frac{\partial y^j}{\partial x^i} dx^i
+$$

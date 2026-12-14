@@ -41,6 +41,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../site_libs/bootstrap/bootstrap-8998cffbfffdba84eed1f4318c7ad9c8.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -69,6 +72,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -118,7 +150,14 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section"></a></li>
+  <li><a href="#teaching-portfolio-fall-2026" id="toc-teaching-portfolio-fall-2026" class="nav-link active" data-scroll-target="#teaching-portfolio-fall-2026">Teaching Portfolio: Fall 2026</a>
+  <ul class="collapse">
+  <li><a href="#communication" id="toc-communication" class="nav-link" data-scroll-target="#communication">Communication</a></li>
+  <li><a href="#collaboration" id="toc-collaboration" class="nav-link" data-scroll-target="#collaboration">Collaboration</a></li>
+  <li><a href="#reflection" id="toc-reflection" class="nav-link" data-scroll-target="#reflection">Reflection</a></li>
+  <li><a href="#curiosity" id="toc-curiosity" class="nav-link" data-scroll-target="#curiosity">Curiosity</a></li>
+  <li><a href="#self-improvement" id="toc-self-improvement" class="nav-link" data-scroll-target="#self-improvement">Self-Improvement</a></li>
+  </ul></li>
   </ul>
 </nav>
     </div>
@@ -144,10 +183,66 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section"></h2>
+<section id="teaching-portfolio-fall-2026" class="level1">
+<h1>Teaching Portfolio: Fall 2026</h1>
+<p>In the middle of September, I was called to take over for a TA who was not able to teach anymore. The course was Math 110E, “Finite Math for Business.” This course had an additional support class, which was where my role as a TA came in. It was my job to lead the support class, encouraging problem-solving and collaboration twice a week. Although I took over on short notice, I was eager to learn the ropes. This was my first semester teaching, and it was also a steep learning curve due to missing out on orientation. I sometimes had to improvise in the earlier lessons as I learned the rhythm of the course. As the weeks went on, I grew more experienced and comfortable in class.</p>
+<p>My “teaching artifacts” from this semester include a list of questions my students raised in groups, an example warm-up problem meant to promote collaboration, a problem that illustrates reflection, an in-class worksheet meant to inspire mathematical curiosity, and an excerpt from a Canvas announcement I made meant to encourage long-term self-improvement.</p>
+<section id="communication" class="level2">
+<h2 class="anchored" data-anchor-id="communication">Communication</h2>
+<p>My students all came from different backgrounds and levels of preparation, and as I taught I would continually have to adjust my preconceptions of what an average student would know at the college freshman level. I myself entered college with significant gaps in my mathematical preparation, and while I was able to use Khan Academy to fill in all my gaps, this was a nontrivial task, and I could not simply ask every one of my students to do the same.</p>
+<p>It was a serious challenge to probe the specific difficulties my students had. If I simply asked, “Does anyone have any questions?” I was unlikely to get even a single raised hand. I could observe each individual student as they worked on problems, but in a fifty-minute class, this would likely consume more than half the time I had. Moreover, my students’ skills were constantly evolving, and a student might struggle with something on Tuesday and have figured it out by Thursday.</p>
+<p>To facilitate communication of their questions, I knew I needed to make them more comfortable asking about more “basic” stuff. So I asked students to form groups and come up with questions together about the material. I encouraged them to include topics they had been struggling with for a while, not just new concepts. I had them write their questions, as a group, on the whiteboard. This was an effective strategy, and I used it frequently as the course went on.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="questions.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The document consolidating questions students asked during this activity. I took time in class to answer each of these questions."><img src="questions.png" class="img-fluid figure-img" alt="group questions"></a></p>
+<figcaption>The document consolidating questions students asked during this activity. I took time in class to answer each of these questions.</figcaption>
+</figure>
+</div>
+</section>
+<section id="collaboration" class="level2">
+<h2 class="anchored" data-anchor-id="collaboration">Collaboration</h2>
+<p>As a beginner teacher, I had difficulty getting everyone engaged at the start of class. Some students would continue their conversations even after our official start time, or they would use their phones after I began speaking. This was part of the learning curve, and one strategy I began using to get the class on-topic was to start off with “warm-up” problems. Students worked on these problems in groups, which gave them opportunities to collaborate, even when the actual class had less group work that day.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="collaboration.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="An example of one of the warm-up problems. These problems also helped students develop mathematical intuition and strengthen foundations."><img src="collaboration.png" class="img-fluid figure-img" style="width:100.0%" alt="An example of one of the warm-up problems. These problems also helped students develop mathematical intuition and strengthen foundations."></a></p>
+<figcaption>An example of one of the warm-up problems. These problems also helped students develop mathematical intuition and strengthen foundations.</figcaption>
+</figure>
+</div>
+<p>Of course, the warm-ups constituted just the first few minutes of class, and a typical day consisted of a lot of group work at the white boards. I tried to encourage the less talkative students to participate as well. One student in particular voiced that they preferred collaborative days over individual days, since they felt that they learned the material better when they were able to talk about it more.</p>
+</section>
+<section id="reflection" class="level2">
+<h2 class="anchored" data-anchor-id="reflection">Reflection</h2>
+<p>One focus of my teaching was to encourage students to reflect back on the original problem once they obtain what seems like a solution, especially after carrying out a long computation. Some students disliked that it can feel like they are being asked to learn arbitrary techniques, or a “bag of tricks,” to simply get the answer to a question. I tried to always encourage students to take a step back from the raw mathematics and look at the bigger picture of the problem. When calculating the future balance of a loan, a student may blindly plug numbers into the loan formula and then get a number, and then write that number down without ever reflecting on whether or not it makes any sense. For example, say that the future balance of the loan turned out to be a negative number. Would this make any sense in the original problem? Looking back at their work, a student may find that they had made a mistake somewhere along the way.</p>
+<p>Another example, which I incorporated into my class, is that we are asked to solve a particular equation. In order to solve it, we transform it in some way (e.g., exponentiating a logarithmic equation). However, unbeknownst to us, we have inadvertently gained an extraneous solution that is invalid. But if we never reflect on the original equation, we will not even know this.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="reflection.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="In problem 3, exponentiating and simplifying gives x^2 + 3x - 18 = 0, which has solutions x = 3 and x=-6. But if we plug x=-6 back into our original logarithmic equation, we are left with a negative number inside of the log. So this is not a solution to our original equation."><img src="reflection.png" class="img-fluid figure-img" style="width:100.0%" alt="In problem 3, exponentiating and simplifying gives x^2 + 3x - 18 = 0, which has solutions x = 3 and x=-6. But if we plug x=-6 back into our original logarithmic equation, we are left with a negative number inside of the log. So this is not a solution to our original equation."></a></p>
+<figcaption>In problem 3, exponentiating and simplifying gives <span class="math inline">\(x^2 + 3x - 18 = 0\)</span>, which has solutions <span class="math inline">\(x = 3\)</span> and <span class="math inline">\(x=-6\)</span>. But if we plug <span class="math inline">\(x=-6\)</span> back into our original logarithmic equation, we are left with a negative number inside of the log. So this is not a solution to our original equation.</figcaption>
+</figure>
+</div>
+</section>
+<section id="curiosity" class="level2">
+<h2 class="anchored" data-anchor-id="curiosity">Curiosity</h2>
+<p>I recognized that while the class I TAed for was a “math class,” it was different from most math classes I myself have taken. Many of these students did not necessarily <em>want</em> to be in this class. With this in mind, I wanted them to get a sense of what might be enjoyable about math. One somewhat experimental activity was to give them a worksheet directly relevant to their class material, and which would give them a chance to practice skills necessary to succeed in the course, while also brushing up against some of the more mysterious, advanced parts of math.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="curiosity.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="The in-class worksheet showing the origins of the number e."><img src="curiosity.png" class="img-fluid figure-img" alt="worksheet"></a></p>
+<figcaption>The in-class worksheet showing the origins of the number <span class="math inline">\(e\)</span>.</figcaption>
+</figure>
+</div>
+<p>Of course, the worksheet gave students a chance to practice computing interest in their calculator. Calculator-entry is a common source of error for students in these problems. But it also allowed them to witness growth (from an increasing exponent) competing with decay (from an increasing denominator) to ultimately balance out, giving the number <span class="math inline">\(e\)</span>. This inspired curiosity in some students, who were puzzled that it should converge to a specific value at all.</p>
+</section>
+<section id="self-improvement" class="level2">
+<h2 class="anchored" data-anchor-id="self-improvement">Self-Improvement</h2>
+<p>As we approached the end of the semester, it became clear that some students were not going to pass the course. I encouraged students who were at risk of not passing to keep working on the material. In a Canvas announcement, I reiterated what I said in class:</p>
+<blockquote class="blockquote">
+<p>As I mentioned, we are almost done with the class, and it will be difficult to make significant changes to your grade at this point. However, <strong>please do not give up!</strong> If you are in danger of not passing: the knowledge and skills you practice now will serve you well if you retake the course. That knowledge will not “reset” or go away, and your focus now should be on improving yourself and your understanding of the material. I am here to help you on that path, as are our wonderful LAs. Each one of you is capable of learning this material, and you should be proud of yourself that you’ve come this far. [Excerpt from my Canvas announcement]</p>
+</blockquote>
+<p>The following week, I had a student come to office hours determined to learn matrix operations well. I focused on adding and scaling matrices, but I noticed a frequent issue with adding negative numbers.</p>
+<p>I drew a number line on the whiteboard and demonstrated what it means to add a negative; it simply means go left on the number line. As the student improved at matrix operations, he pointed to the number line and said, “This picture helped so much.” It had been so long since I learned about number lines, but it struck me in that moment what a powerful conceptual tool this was for teaching. It is something I will use when explaining this in the future.</p>
 
 
+</section>
 </section>
 
 </main> <!-- /main -->
@@ -552,6 +647,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

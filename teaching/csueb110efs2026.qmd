@@ -1,5 +1,55 @@
 ---
 title: "Math 110E: Finite Math for Business (with support)"
+lightbox: true
 ---
 
-## 
+# Teaching Portfolio: Fall 2026
+
+In the middle of September, I was called to take over for a TA who was not able to teach anymore. The course was Math 110E, "Finite Math for Business." This course had an additional support class, which was where my role as a TA came in. It was my job to lead the support class, encouraging problem-solving and collaboration twice a week. Although I took over on short notice, I was eager to learn the ropes. This was my first semester teaching, and it was also a steep learning curve due to missing out on orientation. I sometimes had to improvise in the earlier lessons as I learned the rhythm of the course. As the weeks went on, I grew more experienced and comfortable in class.
+
+My "teaching artifacts" from this semester include a list of questions my students raised in groups, an example warm-up problem meant to promote collaboration, a problem that illustrates reflection, an in-class worksheet meant to inspire mathematical curiosity, and an excerpt from a Canvas announcement I made meant to encourage long-term self-improvement.
+
+## Communication
+
+My students all came from different backgrounds and levels of preparation, and as I taught I would continually have to adjust my preconceptions of what an average student would know at the college freshman level. I myself entered college with significant gaps in my mathematical preparation, and while I was able to use Khan Academy to fill in all my gaps, this was a nontrivial task, and I could not simply ask every one of my students to do the same.
+
+It was a serious challenge to probe the specific difficulties my students had. If I simply asked, "Does anyone have any questions?" I was unlikely to get even a single raised hand. I could observe each individual student as they worked on problems, but in a fifty-minute class, this would likely consume more than half the time I had. Moreover, my students' skills were constantly evolving, and a student might struggle with something on Tuesday and have figured it out by Thursday.
+
+To facilitate communication of their questions, I knew I needed to make them more comfortable asking about more "basic" stuff. So I asked students to form groups and come up with questions together about the material. I encouraged them to include topics they had been struggling with for a while, not just new concepts. I had them write their questions, as a group, on the whiteboard. This was an effective strategy, and I used it frequently as the course went on.
+
+
+![The document consolidating questions students asked during this activity. I took time in class to answer each of these questions.](questions.png){width=50%, fig-alt="group questions"}
+
+## Collaboration
+
+As a beginner teacher, I had difficulty getting everyone engaged at the start of class. Some students would continue their conversations even after our official start time, or they would use their phones after I began speaking. This was part of the learning curve, and one strategy I began using to get the class on-topic was to start off with "warm-up" problems. Students worked on these problems in groups, which gave them opportunities to collaborate, even when the actual class had less group work that day.
+
+![An example of one of the warm-up problems. These problems also helped students develop mathematical intuition and strengthen foundations.](collaboration.png){width=100%}
+
+Of course, the warm-ups constituted just the first few minutes of class, and a typical day consisted of a lot of group work at the white boards. I tried to encourage the less talkative students to participate as well. One student in particular voiced that they preferred collaborative days over individual days, since they felt that they learned the material better when they were able to talk about it more.
+
+## Reflection
+
+One focus of my teaching was to encourage students to reflect back on the original problem once they obtain what seems like a solution, especially after carrying out a long computation. Some students disliked that it can feel like they are being asked to learn arbitrary techniques, or a "bag of tricks," to simply get the answer to a question. I tried to always encourage students to take a step back from the raw mathematics and look at the bigger picture of the problem. When calculating the future balance of a loan, a student may blindly plug numbers into the loan formula and then get a number, and then write that number down without ever reflecting on whether or not it makes any sense. For example, say that the future balance of the loan turned out to be a negative number. Would this make any sense in the original problem? Looking back at their work, a student may find that they had made a mistake somewhere along the way.
+
+Another example, which I incorporated into my class, is that we are asked to solve a particular equation. In order to solve it, we transform it in some way (e.g., exponentiating a logarithmic equation). However, unbeknownst to us, we have inadvertently gained an extraneous solution that is invalid. But if we never reflect on the original equation, we will not even know this.
+
+![In problem 3, exponentiating and simplifying gives $x^2 + 3x - 18 = 0$, which has solutions $x = 3$ and $x=-6$. But if we plug $x=-6$ back into our original logarithmic equation, we are left with a negative number inside of the log. So this is not a solution to our original equation.](reflection.png){width=100%}
+
+## Curiosity
+
+I recognized that while the class I TAed for was a "math class," it was different from most math classes I myself have taken. Many of these students did not necessarily *want* to be in this class. With this in mind, I wanted them to get a sense of what might be enjoyable about math. One somewhat experimental activity was to give them a worksheet directly relevant to their class material, and which would give them a chance to practice skills necessary to succeed in the course, while also brushing up against some of the more mysterious, advanced parts of math. 
+
+![The in-class worksheet showing the origins of the number $e$.](curiosity.png){width=100%, fig-alt="worksheet"}
+
+Of course, the worksheet gave students a chance to practice computing interest in their calculator. Calculator-entry is a common source of error for students in these problems. But it also allowed them to witness growth (from an increasing exponent) competing with decay (from an increasing denominator) to ultimately balance out, giving the number $e$. This inspired curiosity in some students, who were puzzled that it should converge to a specific value at all.
+
+## Self-Improvement
+
+As we approached the end of the semester, it became clear that some students were not going to pass the course. I encouraged students who were at risk of not passing to keep working on the material. In a Canvas announcement, I reiterated what I said in class:
+
+> As I mentioned, we are almost done with the class, and it will be difficult to make significant changes to your grade at this point. However, **please do not give up!** If you are in danger of not passing: the knowledge and skills you practice now will serve you well if you retake the course. That knowledge will not "reset" or go away, and your focus now should be on improving yourself and your understanding of the material. I am here to help you on that path, as are our wonderful LAs. Each one of you is capable of learning this material, and you should be proud of yourself that you've come this far. [Excerpt from my Canvas announcement]
+
+The following week, I had a student come to office hours determined to learn matrix operations well. I focused on adding and scaling matrices, but I noticed a frequent issue with adding negative numbers.
+
+I drew a number line on the whiteboard and demonstrated what it means to add a negative; it simply means go left on the number line. As the student improved at matrix operations, he pointed to the number line and said, "This picture helped so much." It had been so long since I learned about number lines, but it struck me in that moment what a powerful conceptual tool this was for teaching. It is something I will use when explaining this in the future.
