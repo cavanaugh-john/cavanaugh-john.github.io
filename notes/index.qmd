@@ -11,9 +11,12 @@ Work in progress.
 
 ## Expositions
 
+Work in progress.
+<!--
 - [Three-Manifolds with Positive Ricci Curvature](/notes/exposition/hamilton1982.qmd)
 - [Uniformization Theorem for Riemann Surfaces: The Classical Theory](/notes/exposition/uniformization-i.qmd)
 - [Uniformization Theorem for Riemann Surfaces: By Ricci Flow](/notes/exposition/uniformization-ii.qmd)
+-->
 
 ## Exercise Solutions
 
