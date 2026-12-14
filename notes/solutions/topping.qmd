@@ -3,7 +3,7 @@ title: "Topping's Lectures on Ricci Flow"
 ---
 
 While Topping's notes do not have any numbered exercises, I have found it useful to carry out the following
-verifications as I've read along.
+verifications as I've read along. This is a living document, and I am adding to it as I progress through the notes.
 
 # Chapter 1
 
